@@ -1,0 +1,4 @@
+{"input": null, "decision": "ask", "on_hand": null, "to_buy": null}
+{"input": [], "decision": "shop", "on_hand": [], "to_buy": ["لیمو", "آب"]}
+{"input": ["لیمو"], "decision": "shop", "on_hand": ["لیمو"], "to_buy": ["آب"]}
+{"input": ["لیمو", "آب"], "decision": "ready", "on_hand": ["لیمو", "آب"], "to_buy": []}
